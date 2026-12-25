@@ -1,6 +1,7 @@
 # Digital_Controller_Task03
 Verilog HDL testbench simulation and verification of a Digital Controller as part of the SWYNEX Technologies VLSI Design Internship – Task 03.
-SWYNEX VLSI Internship – Task 03
+
+# SWYNEX VLSI Internship – Task 03
 Project Title Digital Controller – Testbench Simulation and Verification
 
 Objective The objective of this task is to simulate testbench cases and compare expected outputs with observed outputs using Verilog HDL.
